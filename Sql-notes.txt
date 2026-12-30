@@ -1,0 +1,9 @@
+SQL is Structured Query Language..
+--- SQL Commands ---
+1. DDL
+2. DML
+3. DQL
+4. DCL
+5. TCL
+
+Shreyash Madhavrao Hassekar
