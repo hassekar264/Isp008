@@ -6,4 +6,4 @@ SQL is Structured Query Language..
 4. DCL
 5. TCL
 
-Shreyash Madhavrao Hassekar
+Shreyash Hassekar
